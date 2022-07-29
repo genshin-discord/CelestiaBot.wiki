@@ -9,8 +9,9 @@
 
 1. Login [hoyolab](https://www.hoyolab.com/home) or [米游社](https://bbs.mihoyo.com/ys/)
 2. Press **F12**
-3. input ```document.cookie```
-4. Copy that string and paste into bot's /reg command.
+3. Find **Console** Tab
+4. input ```document.cookie``` and press Enter
+5. Copy that string and paste into bot's /reg command.
 
 ![image](https://user-images.githubusercontent.com/109652760/180731069-5519c333-587c-4afa-8fb2-8f54613bca7f.png)
 
