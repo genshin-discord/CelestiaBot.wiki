@@ -9,15 +9,20 @@
 
 1. Login [hoyolab](https://www.hoyolab.com/home) or [米游社](https://bbs.mihoyo.com/ys/)
 2. Press **F12**
-3. Find **Console** Tab
-4. input ```document.cookie``` and press Enter
-5. Copy that string and paste into bot's /reg command.
+3. Find **Network** Tab
+4. Press **F5** to refresh the page
+5. Click the first requests appeared in network tab
+6. Copy the cookie string
 
-![image](https://user-images.githubusercontent.com/109652760/180731069-5519c333-587c-4afa-8fb2-8f54613bca7f.png)
+![image](https://user-images.githubusercontent.com/109652760/204215181-3882eb51-03fd-4919-a20d-c6fab4f14f5f.png)
 
-*Note: this cookies string is shorter than normal because I'm not logged in.*
+*Update 2022-11-28: New work around for httponly cookies*
 
 ## How to get cookies on mobile phone
+
+*Update 2022-11-28: mihoyo has enabled httponly for critical cookies, mobile users might not able to fetch cookies correctly*
+
+*Update 2022-11-28: Seems only 米游社 enabled httponly cookies protection, NOT in hoyolab*
 
 1. Open random page with safari, I'm using google as example.
 2. Press share button and add this page as bookmark.
