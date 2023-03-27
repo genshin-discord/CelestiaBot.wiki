@@ -1,6 +1,6 @@
-Welcome to the genshinbot wiki!
+Welcome to the CelestiaBot wiki!
 
 ## Register help
 ----
-see https://github.com/genshin-discord/genshinbot/wiki/GenshinBot-registration-help
+see https://github.com/genshin-discord/CelestiaBot/wiki/GenshinBot-registration-help
 
