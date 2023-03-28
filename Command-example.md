@@ -16,3 +16,6 @@
 # /codes
 ![image](https://user-images.githubusercontent.com/109652760/228123301-5f2f0924-2c30-4d62-8f3f-8efbcb4f0432.png)
 
+# /artifact_rank
+![image](https://user-images.githubusercontent.com/109652760/179930084-7a0e4022-fb25-4bee-b2c2-71b9359d0707.png)
+
